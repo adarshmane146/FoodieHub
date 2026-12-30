@@ -1,0 +1,18 @@
+# Maven & Build Output
+target/
+*.war
+
+# Eclipse Metadata
+.project
+.classpath
+.settings/
+.metadata/
+RemoteSystemsTempFiles/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Local DB credentials (keep a template if publishing publicly)
+# src/main/resources/db.properties

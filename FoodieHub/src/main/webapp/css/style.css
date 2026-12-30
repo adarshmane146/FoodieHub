@@ -1,0 +1,140 @@
+/* FoodieHub Theme: Orange (#EA580C), White (#FFFFFF), Dark (#1F2937) */
+:root {
+    --fh-orange: #EA580C;
+    --fh-orange-dark: #C2410C;
+    --fh-orange-light: #FFF7ED;
+    --fh-dark: #1F2937;
+    --fh-darker: #111827;
+    --fh-bg: #F9FAFB;
+}
+
+body {
+    background-color: var(--fh-bg);
+    color: var(--fh-dark);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+.navbar-foodie {
+    background-color: var(--fh-darker);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.brand-text {
+    color: #FFFFFF;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+}
+
+.brand-accent {
+    color: var(--fh-orange);
+}
+
+.text-foodie {
+    color: var(--fh-orange) !important;
+}
+
+.bg-foodie {
+    background-color: var(--fh-orange) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-foodie {
+    background-color: var(--fh-orange);
+    border-color: var(--fh-orange);
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.btn-foodie:hover,
+.btn-foodie:focus {
+    background-color: var(--fh-orange-dark);
+    border-color: var(--fh-orange-dark);
+    color: #FFFFFF;
+}
+
+.btn-outline-foodie {
+    border-color: var(--fh-orange);
+    color: var(--fh-orange);
+    font-weight: 600;
+}
+
+.btn-outline-foodie:hover {
+    background-color: var(--fh-orange);
+    color: #FFFFFF;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #111827 0%, #1F2937 55%, #7C2D12 100%);
+    color: #FFFFFF;
+    padding: 4.5rem 0;
+}
+
+.card-foodie {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(17, 24, 39, 0.06);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.card-foodie-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(17, 24, 39, 0.11);
+}
+
+.card-img-food {
+    height: 185px;
+    object-fit: cover;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+}
+
+.badge-veg {
+    background-color: #16A34A;
+    color: #FFFFFF;
+}
+
+.badge-nonveg {
+    background-color: #DC2626;
+    color: #FFFFFF;
+}
+
+.stat-card {
+    border-left: 4px solid var(--fh-orange);
+    border-radius: 12px;
+}
+
+.auth-wrapper {
+    max-width: 480px;
+    margin: 2.5rem auto;
+}
+
+.footer-foodie {
+    background-color: var(--fh-darker);
+    color: #9CA3AF;
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+}
+
+.cart-badge {
+    background-color: var(--fh-orange);
+    color: #FFFFFF;
+    font-size: 0.72rem;
+    padding: 0.22em 0.52em;
+    border-radius: 999px;
+    vertical-align: top;
+}
+
+.status-badge-PENDING { background-color: #FEF3C7; color: #92400E; }
+.status-badge-CONFIRMED { background-color: #DBEAFE; color: #1E40AF; }
+.status-badge-PREPARING { background-color: #FFEDD5; color: #9A3412; }
+.status-badge-READY_FOR_PICKUP { background-color: #E0E7FF; color: #3730A3; }
+.status-badge-OUT_FOR_DELIVERY { background-color: #CFFAFE; color: #155E75; }
+.status-badge-DELIVERED { background-color: #DCFCE7; color: #166534; }
+.status-badge-CANCELLED { background-color: #FEE2E2; color: #991B1B; }
